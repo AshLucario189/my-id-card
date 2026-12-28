@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b4e">
+  <meta name="description" content="A clean, responsive digital student ID card.">
+  <title>Student ID Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Student identity card home">
+        <span class="brand-mark">ID</span>
+        <span class="brand-name">STUDENT<span>IDENTITY</span></span>
+      </a>
+      <span class="topbar-note"><span class="status-dot"></span> DIGITAL ID PREVIEW</span>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">PERSONAL IDENTIFICATION</p>
+      <h1 id="page-title">Your identity,<br><em>beautifully presented.</em></h1>
+      <p class="intro-copy">A digital student identity card. Your photograph and personal details can be added whenever you're ready.</p>
+    </section>
+
+    <section class="stage" aria-label="Student ID card preview">
+      <div class="lanyard" aria-hidden="true"><span class="lanyard-loop"></span><span class="lanyard-clip"></span></div>
+      <article class="id-card">
+        <div class="card-top">
+          <div class="institution-mark" aria-hidden="true">
+            <span class="mark-line"></span><span class="mark-core">G</span><span class="mark-line"></span>
+          </div>
+          <div class="institution">
+            <p class="institution-kicker">G. PULLA REDDY</p>
+            <h2>ENGINEERING COLLEGE</h2>
+            <p class="institution-location">Kurnool, Andhra Pradesh</p>
+          </div>
+          <div class="card-chip" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+
+        <div class="card-rule"><span>STUDENT IDENTITY CARD</span><span class="rule-line"></span><span>2026 — 2028</span></div>
+
+        <div class="card-body">
+          <div class="photo-frame">
+            <div class="photo-placeholder">
+              <svg viewBox="0 0 64 64" role="img" aria-label="Photo placeholder">
+                <circle cx="32" cy="22" r="11"></circle>
+                <path d="M10 57c2-13 10-20 22-20s20 7 22 20"></path>
+              </svg>
+              <span>PHOTO</span>
+            </div>
+            <span class="photo-caption">STUDENT</span>
+          </div>
+
+          <div class="details">
+            <div class="student-name">
+              <span class="field-label">STUDENT NAME</span>
+              <h3>Ravikumar Badrinarayana</h3>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-item"><span class="field-label">COURSE</span><strong>B.Tech — CSE</strong></div>
+              <div class="detail-item"><span class="field-label">BATCH</span><strong>2024 – 2028</strong></div>
+              <div class="detail-item"><span class="field-label">STUDENT ID</span><strong class="blank-value">—</strong></div>
+              <div class="detail-item"><span class="field-label">DATE OF BIRTH</span><strong class="blank-value">—</strong></div>
+              <div class="detail-item wide"><span class="field-label">VALIDITY</span><strong>2024 – 2028</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-bottom">
+          <div class="bottom-note"><span class="mini-seal">G</span><span>OFFICIAL STUDENT<br>IDENTIFICATION</span></div>
+          <div class="signature"><span class="signature-line"></span><span>AUTHORIZED SIGNATURE</span></div>
+        </div>
+        <div class="card-accent"></div>
+      </article>
+      <div class="stage-shadow" aria-hidden="true"></div>
+    </section>
+
+    <footer class="page-footer">
+      <span>PERSONAL DIGITAL ID</span>
+      <span class="footer-divider"></span>
+      <span>DESIGNED FOR CLARITY</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
